@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://noonwright.baltajmn.dev/sitemap.xml
