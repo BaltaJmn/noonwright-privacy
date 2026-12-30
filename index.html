@@ -14,7 +14,12 @@
 <div class="hero">
 <h1>A sundial that remembers a moment.</h1>
 <p>Noonwright is a Mac app that draws a true sundial for one place on Earth, yours, and gives you the files to cut, engrave or print it. Choose a date and a time, and every year the tip of the shadow comes back to the mark you left there.</p>
-<!--GET-->
+<p id="get">For Mac, macOS 14 or later.</p>
+<script>
+// The button shows up by itself the day the app is on sale.
+function sale(r){if(r.resultCount)document.getElementById('get').innerHTML='<a class="get" href="https://apps.apple.com/app/id6853933371">Get it on the Mac App Store</a>'}
+</script>
+<script async src="https://itunes.apple.com/lookup?id=6853933371&callback=sale"></script>
 <img src="/assets/dial.jpg" width="1600" height="1010" alt="A brass sundial on a stone pedestal. The tip of the gnomon's shadow touches a red star on the line for 14 June.">
 </div>
 <section class="two">
